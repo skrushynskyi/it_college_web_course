@@ -1,0 +1,1 @@
+{"name":"lab11-todo-api","version":"1.0.0","private":true,"scripts":{"start":"node server.js","dev":"node --watch server.js","test":"node test.cjs"},"dependencies":{"express":"^5.1.0","swagger-jsdoc":"^6.2.8","swagger-ui-express":"^5.0.1"}}
