@@ -15,7 +15,22 @@ button{background:#17334e;color:white;border:0;border-radius:6px;padding:.65rem 
 table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:.6rem;border-bottom:1px solid #e0e7eb}td{font-family:monospace;overflow-wrap:anywhere}
 a{color:#245e80}footer{padding:1rem 1.25rem;text-align:center;color:#536b7b}
 </style>
-<script defer>// Варіант 1. Номер у журналі — 13.
+
+</head>
+<body>
+<header><p>WEB-програмування · Варіант 1</p><h1>Робота з функціями у JavaScript</h1><p>Лабораторна робота №4 · Номер у журналі 13</p></header>
+<main>
+<section><h2>Вхідні дані</h2>
+<form id="examples">
+<label>n<input id="n" type="number" min="0" max="1000" step="1" value="5" required></label>
+<label>a<input id="a" type="number" step="any" value="3" required></label>
+<label>b<input id="b" type="number" step="any" value="4" required></label>
+<label>Множник<input id="multiplier" type="number" step="any" value="2" required></label>
+<button type="submit">Обчислити</button></form></section>
+<section><h2>Результати завдань</h2><table><thead><tr><th>Функція</th><th>Результат</th></tr></thead><tbody id="results" aria-live="polite"></tbody></table></section>
+<a href="index.html">До переліку лабораторних</a>
+</main><footer>КН-310 · Крушинський Сергій</footer>
+<script>// Варіант 1. Номер у журналі — 13.
 function calculateSum(n) {
   if (!Number.isSafeInteger(n) || n < 0) throw new RangeError("n має бути невід’ємним цілим");
   return n * (n + 1) / 2;
@@ -102,18 +117,4 @@ if (typeof document !== "undefined") {
   render();
 }
 </script>
-</head>
-<body>
-<header><p>WEB-програмування · Варіант 1</p><h1>Робота з функціями у JavaScript</h1><p>Лабораторна робота №4 · Номер у журналі 13</p></header>
-<main>
-<section><h2>Вхідні дані</h2>
-<form id="examples">
-<label>n<input id="n" type="number" min="0" max="1000" step="1" value="5" required></label>
-<label>a<input id="a" type="number" step="any" value="3" required></label>
-<label>b<input id="b" type="number" step="any" value="4" required></label>
-<label>Множник<input id="multiplier" type="number" step="any" value="2" required></label>
-<button type="submit">Обчислити</button></form></section>
-<section><h2>Результати завдань</h2><table><thead><tr><th>Функція</th><th>Результат</th></tr></thead><tbody id="results" aria-live="polite"></tbody></table></section>
-<a href="index.html">До переліку лабораторних</a>
-</main><footer>КН-310 · Крушинський Сергій</footer>
 </body></html>

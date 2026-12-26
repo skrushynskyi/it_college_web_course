@@ -397,27 +397,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
   }
 }
 
-</style><script defer>const filters = document.querySelectorAll("[data-filter]");
-const cards = document.querySelectorAll(".news-card");
-const count = document.querySelector(".count");
-filters.forEach(button => button.addEventListener("click", () => {
-  filters.forEach(item => {
-    const selected = item === button;
-    item.classList.toggle("selected", selected);
-    item.setAttribute("aria-pressed", String(selected));
-  });
-  let visible = 0;
-  cards.forEach(card => {
-    const show = button.dataset.filter === "Усі" || card.dataset.category === button.dataset.filter;
-    card.hidden = !show;
-    if (show) visible++;
-  });
-  count.textContent = visible === 1 ? "1 матеріал" : "4 матеріали";
-}));
-document.querySelectorAll(".mobile-nav a").forEach(link => link.addEventListener("click", () => {
-  document.querySelector(".mobile-nav").open = false;
-}));
-</script></head>
+</style></head>
 <body><a class="skip" href="#news">Перейти до новин</a>
 <header class="site-header"><div class="header-inner">
 <a class="brand" href="#top" aria-label="Львівська політехніка, на початок"><span class="brand__mark" aria-hidden="true">LP</span><span>Львівська<br><strong>політехніка</strong></span></a>
@@ -461,4 +441,25 @@ document.querySelectorAll(".mobile-nav a").forEach(link => link.addEventListener
 </article>
 </div></section></main>
 <footer id="about" class="site-footer"><div><strong>Львівська політехніка</strong><p>Навчальний макет · Лабораторна робота №3</p></div><a href="https://lpnu.ua/">Джерело новин ↗</a></footer>
+<script>const filters = document.querySelectorAll("[data-filter]");
+const cards = document.querySelectorAll(".news-card");
+const count = document.querySelector(".count");
+filters.forEach(button => button.addEventListener("click", () => {
+  filters.forEach(item => {
+    const selected = item === button;
+    item.classList.toggle("selected", selected);
+    item.setAttribute("aria-pressed", String(selected));
+  });
+  let visible = 0;
+  cards.forEach(card => {
+    const show = button.dataset.filter === "Усі" || card.dataset.category === button.dataset.filter;
+    card.hidden = !show;
+    if (show) visible++;
+  });
+  count.textContent = visible === 1 ? "1 матеріал" : "4 матеріали";
+}));
+document.querySelectorAll(".mobile-nav a").forEach(link => link.addEventListener("click", () => {
+  document.querySelector(".mobile-nav").open = false;
+}));
+</script>
 </body></html>
