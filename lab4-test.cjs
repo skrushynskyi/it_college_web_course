@@ -1,0 +1,13 @@
+const assert = require("node:assert/strict");
+const f = require("./lab4-main.js");
+assert.equal(f.calculateSum(5), 15);
+assert.equal(f.calculateSum(0), 0);
+assert.equal(f.multiply(3, 4), 12);
+assert.equal(f.power(3, 4), 81);
+assert.ok(Math.abs(f.harmonicSeries(5) - 137 / 60) < 1e-12);
+assert.equal(f.harmonicSeries(0), 0);
+assert.throws(() => f.harmonicSeries(-1), RangeError);
+assert.equal(f.createMultiplier(2)(3), 6);
+assert.equal(f.applyFunction(3, x => x ** 2), 9);
+assert.deepEqual([...f.processSet(new Set([1, 2]), x => x * 2)], [2, 4]);
+console.log("Усі перевірки пройдено");
